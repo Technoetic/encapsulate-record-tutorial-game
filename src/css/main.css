@@ -1,0 +1,6 @@
+/* @MX:NOTE Step042 CSS entry layer for legacy bundler and context-friendly imports. */
+@import url("./tokens.css");
+@import url("./layout.css");
+@import url("./components.css");
+@import url("./states.css");
+@import url("./awwwards-applied.css");

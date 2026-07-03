@@ -1,0 +1,5 @@
+<!-- @MX:NOTE Step072 favicon prevents Lighthouse favicon.ico 404 without changing learner UI. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Encapsulate Record Lab">
+  <rect x="5" y="4" width="22" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="3" />
+  <path d="M11 10h10v3H11zm0 6h10v3H11zm0 6h7v3h-7z" fill="currentColor" />
+</svg>

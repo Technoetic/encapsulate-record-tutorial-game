@@ -1,0 +1,2 @@
+/* @MX:NOTE Step042 keeps src/css entry compatibility while src/styles/tokens.css remains the token SoT. */
+@import url("../styles/tokens.css");

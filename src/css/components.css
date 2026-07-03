@@ -1,0 +1,2 @@
+/* @MX:NOTE Step042 routes component CSS through src/css without duplicating the source of truth. */
+@import url("../styles/components.css");

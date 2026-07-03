@@ -1,0 +1,50 @@
+/* @MX:NOTE Step037 design-token source of truth for the Route-Map Lab UI. */
+:root {
+	--font-ui: "Helvetica Neue", "Segoe UI", sans-serif;
+	--font-display: georgia, "Times New Roman", serif;
+	--color-bg: #f1eee8;
+	--color-surface: #fbfaf7;
+	--color-surface-muted: #ebe7df;
+	--color-ink: #171717;
+	--color-ink-muted: #5a5750;
+	--color-line: #242424;
+	--color-line-soft: #d6cec2;
+	--color-accent: #2779a7;
+	--color-accent-strong: #185d81;
+	--color-success: #49c5b6;
+	--color-warning: #df6c4f;
+	--color-warning-wash: color-mix(
+		in srgb,
+		var(--color-warning) 12%,
+		transparent
+	);
+	--color-reward: #ecd06f;
+	--space-1: 4px;
+	--space-2: 8px;
+	--space-3: 16px;
+	--space-4: 24px;
+	--space-5: 32px;
+	--radius-0: 0;
+	--radius-1: 4px;
+	--radius-2: 8px;
+	--border-thin: 1px solid var(--color-line-soft);
+	--border-strong: 1px solid var(--color-line);
+	--border-soft: 1px solid var(--color-line-soft);
+	--pattern-blocked-route: repeating-linear-gradient(
+		90deg,
+		var(--color-line),
+		var(--color-line) var(--space-1),
+		transparent var(--space-1),
+		transparent var(--space-2)
+	);
+	--shadow-soft: 0 12px 16px rgb(23 23 23 / 8%);
+	--text-xs: 0.75rem;
+	--text-sm: 0.875rem;
+	--text-md: 1rem;
+	--text-lg: 1.5rem;
+	--text-xl: 2rem;
+	--text-hero: 3rem;
+	--rail-width: 17rem;
+	--feedback-width: 19rem;
+	--header-min: 6rem;
+}

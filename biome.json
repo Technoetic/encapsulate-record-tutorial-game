@@ -1,0 +1,56 @@
+{
+	"$schema": "https://biomejs.dev/schemas/2.5.1/schema.json",
+	"vcs": {
+		"enabled": false,
+		"clientKind": "git",
+		"useIgnoreFile": false
+	},
+	"files": {
+		"ignoreUnknown": false,
+		"includes": [
+			"src/**",
+			"tests/**",
+			"index.html",
+			"playwright.config.js",
+			"vitest.config.js",
+			"stylelint.config.js",
+			"biome.json",
+			"package.json",
+			"lighthouserc.cjs",
+			"step_archive/_tmp/step086-capture.mjs",
+			"step_archive/_tmp/step087-keyboard.mjs",
+			"step_archive/_tmp/step088-mouse.mjs",
+			"step_archive/_tmp/step089-design-capture.mjs",
+			"step_archive/_tmp/step090-console-sweep.mjs",
+			"step_archive/_tmp/step092-grid-capture.mjs",
+			"step_archive/_tmp/step096-lhci-summary.mjs",
+			"step_archive/_tmp/step097-visual-regression.mjs",
+			"step_archive/_tmp/step102-a11y-scan.mjs",
+			"step_archive/_tmp/step104-bundle-budget.mjs",
+			"step_archive/_tmp/step106-monitoring.mjs"
+		]
+	},
+	"formatter": {
+		"enabled": true,
+		"indentStyle": "tab"
+	},
+	"linter": {
+		"enabled": true,
+		"rules": {
+			"preset": "recommended"
+		}
+	},
+	"javascript": {
+		"formatter": {
+			"quoteStyle": "double"
+		}
+	},
+	"assist": {
+		"enabled": true,
+		"actions": {
+			"source": {
+				"organizeImports": "on"
+			}
+		}
+	}
+}

@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+.lighthouseci/
+
+step_archive/
+.claude/
+.mcp.json
+AGENTS.md
+CLAUDE.md
+CODEX_PROMPT.md
+
+*.log
+*.tmp

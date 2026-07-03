@@ -1,0 +1,173 @@
+/* @MX:NOTE Step037 visual states show routes, gates, badges, and sealed snapshots without code snippets. */
+.stage-tab.is-active,
+.stage-tab.is-complete,
+.rail-stage.is-active span,
+.rail-stage.is-complete span,
+.move-card.is-selected,
+.text-button.is-primary {
+	background: var(--color-ink);
+	color: var(--color-surface);
+}
+
+.move-card.is-selected span {
+	color: var(--color-surface-muted);
+}
+
+.stage-tab.is-active span,
+.stage-tab.is-complete span {
+	border-color: var(--color-surface);
+	background: var(--color-ink);
+	color: var(--color-surface);
+}
+
+.rail-stage.is-active,
+.rail-stage.is-complete {
+	color: var(--color-ink);
+}
+
+.stage-tab.is-locked {
+	color: var(--color-ink-muted);
+	background: var(--color-surface-muted);
+}
+
+.node.is-exposed,
+.node.is-loose,
+.node.is-nested {
+	box-shadow: inset 0 0 0 var(--space-1) var(--color-warning-wash);
+}
+
+.badge.is-muted {
+	background: var(--color-surface-muted);
+	color: var(--color-ink-muted);
+}
+
+.state-chip.is-danger {
+	border-color: var(--color-warning);
+}
+
+.state-chip.is-warning {
+	color: var(--color-ink-muted);
+}
+
+.state-chip.is-blocked {
+	border-style: dashed;
+}
+
+.state-chip.is-active {
+	border-color: var(--color-success);
+}
+
+.state-chip.is-danger .state-chip-line,
+.state-chip.is-danger .state-chip-line::after {
+	border-color: var(--color-warning);
+	background: var(--color-warning);
+}
+
+.state-chip.is-warning .state-chip-line,
+.state-chip.is-warning .state-chip-line::after {
+	border-color: var(--color-ink-muted);
+	background: var(--color-ink-muted);
+}
+
+.state-chip.is-blocked .state-chip-line {
+	background: var(--pattern-blocked-route);
+}
+
+.state-chip.is-active .state-chip-line,
+.state-chip.is-active .state-chip-line::after {
+	border-color: var(--color-success);
+	background: var(--color-success);
+}
+
+.map-lane.is-danger,
+.route-line.is-danger,
+.node.is-exposed,
+.node.is-loose,
+.node.is-nested {
+	border-color: var(--color-warning);
+}
+
+.map-lane.is-warning,
+.map-lane.is-stale,
+.route-line.is-warning,
+.route-line.is-stale {
+	color: var(--color-ink-muted);
+}
+
+.map-lane.is-danger .route-stroke,
+.map-lane.is-danger .route-stroke::after,
+.route-line.is-danger .route-stroke,
+.route-line.is-danger .route-stroke::after,
+.node.is-exposed .node-icon,
+.node.is-loose .node-icon,
+.node.is-nested .node-icon {
+	border-color: var(--color-warning);
+	background: var(--color-warning);
+	color: var(--color-ink);
+}
+
+.map-lane.is-warning .route-stroke,
+.map-lane.is-stale .route-stroke,
+.map-lane.is-warning .route-stroke::after,
+.map-lane.is-stale .route-stroke::after,
+.route-line.is-warning .route-stroke,
+.route-line.is-stale .route-stroke,
+.route-line.is-warning .route-stroke::after,
+.route-line.is-stale .route-stroke::after {
+	border-color: var(--color-ink-muted);
+	background: var(--color-ink-muted);
+}
+
+.map-lane.is-blocked .route-stroke,
+.route-line.is-blocked .route-stroke {
+	background: var(--pattern-blocked-route);
+}
+
+.map-lane.is-active .route-stroke,
+.map-lane.is-active .route-stroke::after,
+.route-line.is-active .route-stroke,
+.route-line.is-active .route-stroke::after,
+.node.is-active,
+.node.is-wrapped,
+.node.is-sealed {
+	background: var(--color-success);
+	color: var(--color-ink);
+}
+
+.node.is-active .node-role,
+.node.is-wrapped .node-role,
+.node.is-sealed .node-role {
+	color: var(--color-ink);
+}
+
+.feedback-card.is-success {
+	border-color: var(--color-success);
+}
+
+.feedback-card.is-retry {
+	border-color: var(--color-warning);
+}
+
+.feedback-card.is-info {
+	border-color: var(--color-line-soft);
+	border-left: var(--space-1) solid var(--color-accent);
+}
+
+.feedback-card.is-quiet {
+	border-color: var(--color-line-soft);
+	background: var(--color-surface);
+}
+
+.route-board[data-cue="success"] {
+	box-shadow: 0 0 0 var(--space-1) var(--color-success);
+}
+
+.route-board[data-cue="nudge"] {
+	box-shadow: 0 0 0 var(--space-1) var(--color-warning);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.route-board[data-cue] {
+		transition: box-shadow 160ms ease;
+	}
+}

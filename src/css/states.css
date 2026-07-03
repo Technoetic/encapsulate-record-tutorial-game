@@ -1,0 +1,2 @@
+/* @MX:NOTE Step042 routes visual state CSS through src/css without duplicating the source of truth. */
+@import url("../styles/states.css");
